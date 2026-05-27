@@ -28,7 +28,9 @@ export function ComponentPage({
       </article>
 
       <article className={styles.section}>
-        <h2 className={styles.sectionTitle}>Interview Notes</h2>
+        <h2 className={styles.sectionTitle}>
+          Key points to pay attention to and be aware of
+        </h2>
         <ul className={styles.notes}>
           {meta.notes.map((note) => (
             <li key={note}>{note}</li>

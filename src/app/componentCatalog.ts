@@ -17,7 +17,7 @@ export type ComponentMeta = {
 export const componentCatalog: ComponentMeta[] = [
   {
     id: "tabs",
-    path: "/tabs",
+    path: "/ui-components/tabs",
     label: "Tabs",
     intro:
       "The core idea: keep an activeIndex, render a list of buttons, and show the panel for the selected index.",
@@ -29,7 +29,7 @@ export const componentCatalog: ComponentMeta[] = [
   },
   {
     id: "accordion",
-    path: "/accordion",
+    path: "/ui-components/accordion",
     label: "Accordion",
     intro:
       "Accordion stores open sections by id, so behavior does not break when the list order changes.",
@@ -41,7 +41,7 @@ export const componentCatalog: ComponentMeta[] = [
   },
   {
     id: "autocomplete",
-    path: "/autocomplete",
+    path: "/ui-components/autocomplete",
     label: "Autocomplete",
     intro:
       "Autocomplete connects input state, filtering, highlightedIndex, and option selection.",
@@ -53,7 +53,7 @@ export const componentCatalog: ComponentMeta[] = [
   },
   {
     id: "carousel",
-    path: "/carousel",
+    path: "/ui-components/carousel",
     label: "Carousel",
     intro:
       "Carousel usually stores activeIndex and moves the track with translateX.",
@@ -65,7 +65,7 @@ export const componentCatalog: ComponentMeta[] = [
   },
   {
     id: "dropdown",
-    path: "/dropdown",
+    path: "/ui-components/dropdown",
     label: "Dropdown Menu",
     intro:
       "Dropdown almost always starts with triggerRef, menuRef, open state, and close handlers.",
@@ -77,7 +77,7 @@ export const componentCatalog: ComponentMeta[] = [
   },
   {
     id: "modal",
-    path: "/modal",
+    path: "/ui-components/modal",
     label: "Modal Dialog",
     intro:
       "Modal is usually better as a controlled component: the parent owns open, while the modal owns dialog behavior.",
