@@ -1,0 +1,87 @@
+.carousel {
+  display: grid;
+  gap: 12px;
+}
+
+.viewport {
+  overflow: hidden;
+  border-radius: var(--radius);
+  border: 1px solid var(--border);
+  background: var(--surface);
+}
+
+.track {
+  display: flex;
+  transition: transform 220ms ease;
+}
+
+.slide {
+  flex: 0 0 100%;
+  min-height: 190px;
+  padding: 24px;
+  display: grid;
+  align-content: end;
+  gap: 8px;
+  color: white;
+}
+
+.slide h3,
+.slide p {
+  max-width: 560px;
+  margin: 0;
+}
+
+.slide p {
+  color: rgba(255, 255, 255, 0.84);
+}
+
+.controls {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.buttonGroup {
+  display: flex;
+  gap: 8px;
+}
+
+.iconButton {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 38px;
+  min-height: 38px;
+  padding: 0;
+  border: 1px solid var(--border-strong);
+  border-radius: var(--radius);
+  background: var(--surface);
+  cursor: pointer;
+}
+
+.iconButton:hover {
+  border-color: var(--accent);
+  color: var(--accent-strong);
+}
+
+.dots {
+  display: flex;
+  gap: 6px;
+}
+
+.dot {
+  width: 10px;
+  height: 10px;
+  padding: 0;
+  border: 1px solid var(--border-strong);
+  border-radius: 999px;
+  background: var(--surface);
+  cursor: pointer;
+}
+
+.dotActive {
+  border-color: var(--accent);
+  background: var(--accent);
+}

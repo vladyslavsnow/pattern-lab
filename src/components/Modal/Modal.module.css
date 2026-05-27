@@ -1,0 +1,78 @@
+.backdrop {
+  position: fixed;
+  z-index: 100;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  padding: 20px;
+  background: rgba(9, 18, 32, 0.5);
+}
+
+.dialog {
+  width: min(100%, 460px);
+  border-radius: var(--radius);
+  background: var(--surface);
+  box-shadow: var(--shadow);
+}
+
+.header,
+.footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 16px;
+  border-bottom: 1px solid var(--border);
+}
+
+.title {
+  margin: 0 0 6px;
+  font-size: 24px;
+  line-height: 1.2;
+  letter-spacing: 0;
+}
+
+.footer {
+  justify-content: flex-end;
+  border-top: 1px solid var(--border);
+  border-bottom: 0;
+}
+
+.body {
+  padding: 16px;
+  color: var(--text-muted);
+}
+
+.button,
+.iconButton {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 38px;
+  border: 1px solid var(--border-strong);
+  border-radius: var(--radius);
+  background: var(--surface);
+  cursor: pointer;
+}
+
+.button {
+  gap: 8px;
+  padding: 8px 12px;
+}
+
+.iconButton {
+  width: 38px;
+  padding: 0;
+}
+
+.button:hover,
+.iconButton:hover {
+  border-color: var(--accent);
+  color: var(--accent-strong);
+}
+
+.dangerButton {
+  border-color: #f5b5b1;
+  background: var(--danger-soft);
+  color: var(--danger);
+}
